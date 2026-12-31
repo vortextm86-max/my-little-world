@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="100" viewBox="0 0 138 50" role="img" aria-label="Выбрать мир и открыть видео">
+<title>Выбрать мир и открыть видео</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2=".85"><stop stop-color="#e3faf1"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<clipPath id="mask"><rect x="1" y="1" width="136" height="48" rx="20"/></clipPath>
+</defs>
+<rect x="1" y="1" width="136" height="48" rx="20" fill="url(#bg)" stroke="#075454" stroke-opacity="0.28" stroke-width="1.2"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<g transform="translate(11 15) scale(0.81)" stroke="#075454" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M2 12a10 10 0 1020 0 10 10 0 10-20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20"/></g><text x="37" y="29.4" font-weight="700" font-size="13.5" fill="#075454" text-anchor="start">Миры</text><path d="M119 21.5l4 4.5 4-4.5" stroke="#075454" stroke-opacity=".63" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
