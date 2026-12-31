@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 280 64" role="img" aria-label="Скачать «Мой маленький мир» 0.17.120 для Android 7.0 и новее">
+<title>Скачать «Мой маленький мир» 0.17.120 для Android 7.0 и новее</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2=".85"><stop stop-color="#ffe77b"/><stop offset="1" stop-color="#ffb532"/></linearGradient>
+<clipPath id="mask"><rect x="1" y="1" width="278" height="62" rx="23"/></clipPath>
+</defs>
+<rect x="1" y="1" width="278" height="62" rx="23" fill="url(#bg)" stroke="#4a2904" stroke-opacity="0.28" stroke-width="1.2"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<style>@media (prefers-reduced-motion:no-preference){.arrow{animation:hop 2.1s ease-in-out 2}@keyframes hop{0%,40%,70%,100%{transform:translateY(0)}55%{transform:translateY(2.7px)}}}</style>
+<g clip-path="url(#mask)" fill="none" stroke="#4a2904" stroke-width="1.15" opacity=".115"><circle cx="269" cy="59" r="13"/><circle cx="269" cy="59" r="24"/><circle cx="269" cy="59" r="35"/><circle cx="269" cy="59" r="46"/><circle cx="269" cy="59" r="57"/><circle cx="269" cy="59" r="68"/><circle cx="269" cy="59" r="79"/></g>
+<circle cx="33" cy="32" r="21" fill="#4a2904"/>
+<g fill="none" stroke="#ffe77b" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round">
+<path class="arrow" d="M33 20v14m-6-6 6 6 6-6"/><path d="M23 35v4q0 3 3 3h14q3 0 3-3v-4"/>
+</g><text x="64" y="30" font-weight="700" font-size="18.2" fill="#4a2904" text-anchor="start">Скачать APK</text><text x="65" y="47" font-weight="500" font-size="11.35" fill="#4a2904" text-anchor="start">Android 7.0 и новее</text><rect x="199" y="19" width="69" height="26" rx="10" fill="#4a2904"/><text x="233.5" y="36.2" font-weight="700" font-size="12.1" fill="#ffe77b" text-anchor="middle">0.17.120</text></g>
+</svg>

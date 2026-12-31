@@ -1,14 +1,31 @@
+<a id="start-here"></a>
+
 # Мой маленький мир
 
-[![Мой маленький мир. Поезд и красная панда на берегу, дельфин и батискаф в море](mir-vk.png)](https://vkvideo.ru/video-244705409_456239017)
+<p align="center">
+  <a href="https://github.com/vortextm86-max/my-little-world/releases/download/v0.17.120/My-Little-World-0.17.120.apk"><img src="download.svg" width="280" alt="Скачать «Мой маленький мир» 0.17.120 для Android 7.0 и новее"></a>
+  <a href="https://vkvideo.ru/video-244705409_456239017"><img src="nav/go-video.svg" width="138" alt="Посмотреть игру за минуту в VK Видео"></a>
+  <a href="https://4pda.to/forum/index.php?showtopic=1133092"><img src="nav/go-forum.svg" width="138" alt="Обсудить «Мой маленький мир» на 4PDA"></a>
+</p>
 
 **Игра для детей от 2 до 5 лет на Android. 5 миров, 25 локаций и больше 1 700 реплик на русском языке. Без рекламы и подписки.**
 
-[Скачать APK для Android](https://github.com/vortextm86-max/my-little-world/releases/download/v0.17.120/My-Little-World-0.17.120.apk) · [Посмотреть игру за минуту](https://vkvideo.ru/video-244705409_456239017) · [Инструкция для родителей](https://kurs-auto.ru/mir/)
+[![Мой маленький мир. Поезд и красная панда на берегу, дельфин и батискаф в море](mir-vk.png)](https://vkvideo.ru/video-244705409_456239017)
+
+<p align="center">
+  <a href="#worlds"><img src="nav/go-worlds.svg" width="138" alt="Выбрать мир и открыть видео"></a>
+  <a href="#parents"><img src="nav/go-family.svg" width="138" alt="Настройки для родителей"></a>
+  <a href="#access"><img src="nav/go-access.svg" width="138" alt="Что доступно бесплатно и что открывает полная версия"></a>
+  <a href="#install"><img src="nav/go-install.svg" width="138" alt="Как установить приложение"></a>
+</p>
 
 Что первым заметит ваш ребенок? Котенка, который тянется лапкой к бабочке, работающий экскаватор или поезд, который ждет зеленого сигнала? Можно задержаться у любимой машины, прислушаться к птицам или сменить мир в любой момент.
 
+<a id="worlds"></a>
+
 ## Куда отправимся сегодня?
+
+Нажмите на название мира или на его картинку, чтобы открыть видео в VK.
 
 | [Утро на ферме](https://vkvideo.ru/video-244705409_456239018) | [Пруд у мельницы](https://vkvideo.ru/video-244705409_456239022) |
 |---|---|
@@ -18,14 +35,38 @@
 | [![Дорожная техника](build2.jpg)](https://vkvideo.ru/video-244705409_456239019) | [![Поезд у заснеженного вокзала](rail0.jpg)](https://vkvideo.ru/video-244705409_456239020) |
 | Поработайте ковшом, загрузите самосвал и проведите под землей машину, которая прокладывает тоннель. | Отправьте поезд, поднимите лыжи в горы по канатной дороге и помогите самолету взлететь. |
 | **[Коралловый риф](https://vkvideo.ru/video-244705409_456239021)** | **Как играть** |
-| [![Сокровища у парусника](closed.jpg)](https://vkvideo.ru/video-244705409_456239021) | ![Выбор из трех режимов](modes.jpg) |
+| [![Сокровища у парусника](closed.jpg)](https://vkvideo.ru/video-244705409_456239021) | [![Выбор из трех режимов](modes.jpg)](https://vkvideo.ru/video-244705409_456239017) |
 | Откройте раковину, подберите ключ к сундуку и помогите черепашкам добраться до моря. | В «Знакомстве» можно исследовать все самому. В «Поручениях» голос подскажет, кому нужна помощь. В «Угадай звук» найдите того, кого слышите. |
 
+<details>
+<summary><b>Показать на примере фермы, как покормить коровку</b></summary>
+
+В локации «Во дворе» прижмите пальцем пучок травы слева внизу. Проведите его к мордочке коровки и отпустите. Коровка начнет жевать.
+
+[![Как перенести траву к коровке и отпустить ее у мордочки](nav/farm-guide.gif)](https://www.youtube.com/watch?v=Le6SD4enWt8)
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Le6SD4enWt8"><img src="nav/go-yt.svg" width="138" alt="Коровка и котенок на ферме, видеоурок"></a>
+  <a href="https://vkvideo.ru/@club244705409"><img src="nav/go-guide.svg" width="138" alt="Смотреть все игровые видео в VK Видео"></a>
+</p>
+
+</details>
+
+<a id="parents"></a>
+
 ## Для родителей
+
+<p align="center">
+  <a href="https://kurs-auto.ru/mir/"><img src="nav/go-home.svg" width="138" alt="Официальный сайт «Мой маленький мир»"></a>
+  <a href="https://kurs-auto.ru/mir/#help"><img src="nav/go-help.svg" width="138" alt="Ответы для родителей"></a>
+  <a href="https://www.youtube.com/watch?v=Le6SD4enWt8"><img src="nav/go-yt.svg" width="138" alt="Коровка и котенок на ферме, видеоурок"></a>
+</p>
 
 - Два ребенка могут играть по очереди на одном устройстве. У каждого свой альбом достижений.
 - Можно задать общий дневной лимит. Игра плавно завершит день и подведет ребенка к перерыву.
 - Громкость речи, музыки и звуков можно менять отдельно. В полной версии есть экспериментальная запись реплик голосом близкого человека. Записи остаются на устройстве.
+
+<a id="access"></a>
 
 ## Что входит в бесплатную версию
 
@@ -35,10 +76,23 @@
 
 **Полная версия стоит 500 рублей за одно устройство.** Разовая покупка открывает все миры без ограничения пробным временем. Дальнейшие дополнения входят в стоимость. Дневной лимит, заданный взрослым, сохраняется. Автоматических списаний нет.
 
+<a id="install"></a>
+
 ## Установка
+
+<p align="center">
+  <a href="https://github.com/vortextm86-max/my-little-world/releases/download/v0.17.120/My-Little-World-0.17.120.apk"><img src="download.svg" width="280" alt="Скачать «Мой маленький мир» 0.17.120 для Android 7.0 и новее"></a>
+  <a href="https://kurs-auto.ru/mir/#start"><img src="nav/go-lesson.svg" width="138" alt="Как установить игру на Android"></a>
+  <a href="#start-here"><img src="nav/go-top.svg" width="138" alt="К началу страницы"></a>
+</p>
 
 1. Скачайте файл [My-Little-World-0.17.120.apk](https://github.com/vortextm86-max/my-little-world/releases/download/v0.17.120/My-Little-World-0.17.120.apk) на телефон или планшет с Android 7.0 или новее. Откройте его из папки загрузок.
 2. При первом запуске подключитесь к интернету и пройдите знакомство. Ферма входит в установочный файл. Дополнительные миры скачиваются из игры.
 3. Для выбора бесплатного мира, покупки и восстановления доступа понадобится интернет. Подробности есть в [инструкции](https://kurs-auto.ru/mir/).
 
-[Видеоканал](https://vkvideo.ru/@club244705409) · [Условия использования и оплаты](https://kurs-auto.ru/mir/terms.html) · [Конфиденциальность](https://kurs-auto.ru/mir/privacy.html) · [Поддержка](mailto:agata.klark@mail.ru)
+<p align="center">
+  <a href="https://4pda.to/forum/index.php?showtopic=1133092"><img src="nav/go-forum.svg" width="138" alt="Обсудить «Мой маленький мир» на 4PDA"></a>
+  <a href="https://vkvideo.ru/video-244705409_456239017"><img src="nav/go-video.svg" width="138" alt="Посмотреть игру за минуту в VK Видео"></a>
+</p>
+
+[Условия использования и оплаты](https://kurs-auto.ru/mir/terms.html) · [Конфиденциальность](https://kurs-auto.ru/mir/privacy.html) · [Поддержка](mailto:agata.klark@mail.ru)
